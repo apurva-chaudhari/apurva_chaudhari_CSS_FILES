@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Borders</title>
+
+    <style>
+        .img1, .img2, .img3 {
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+        }
+
+        .img1 {
+            border-top: 4px solid rgb(241, 176, 158);
+            border-right: 4px dashed rgb(192, 192, 248);
+            border-bottom: 4px dotted rgb(187, 245, 187);
+            border-left: 4px double rgb(239, 178, 239);
+        }
+
+        .img2 {
+            border-top: 5px groove #ffa500;
+            border-right: 5px ridge #a52a2a;
+            border-bottom: 5px inset #ffc0cb;
+            border-left: 5px outset #808080;
+        }
+
+        .img3 {
+            border-top: 3px solid hsl(0, 0%, 0%);
+            border-right: 3px dashed #008080;
+            border-bottom: 3px dotted #800000;
+            border-left: 3px double #ffd700;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="images/nature.webp" class="img1">
+    <img src="images/nature2.jpg" class="img2">
+    <img src="images/nature3.jpg" class="img3">
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Transform Effects</title>
+
+    <style>
+        .row {
+            display: flex;
+            justify-content: center;
+            margin: 30px;
+            gap: 25px;
+        }
+
+        .row img {
+            width: 230px;
+            height: 230px;
+            transition: transform 0.5s;   
+        }
+
+        .rotate img:hover {
+            transform: rotate(15deg);
+        }
+
+        .scale img:hover {
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="row rotate">
+        <img src="images/panda1.webp">
+        <img src="images/panda2.jpg">
+        <img src="images/panda3.jpg">
+    </div>
+
+    <div class="row scale">
+        <img src="images/cat1.webp">
+        <img src="images/cat2.jpg">
+        <img src="images/cat3.jpg">
+    </div>
+
+</body>
+</html>
